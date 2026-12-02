@@ -1,0 +1,36 @@
+JAJO WIDGET TREE
+
+SCREEN 1 - LOGIN
+MaterialApp
+└── LoginScreen (StatefulWidget)
+    └── Scaffold
+        └── SafeArea
+            └── Center
+                └── SingleChildScrollView
+                    └── Form
+                        └── Column
+                            ├── Image.asset (logo)
+                            ├── Text (J.A.JO)
+                            ├── TextFormField (email)
+                            ├── TextFormField (password)
+                            ├── FilledButton (Log In)
+                            ├── OutlinedButton (Sign Up)
+                            └── TextButton (Forgot Password)
+
+SCREEN 2 - DASHBOARD
+DashboardScreen (StatefulWidget)
+└── Scaffold
+    └── SafeArea
+        └── Column
+            ├── Container (header)
+            │   └── Row (avatar, welcome, notification)
+            ├── Expanded
+            │   └── SingleChildScrollView
+            │       └── Column
+            │           ├── Row (time cards)
+            │           ├── Container
+            │           │   └── Stack
+            │           │       ├── Column (balance details)
+            │           │       └── Positioned (wallet icon)
+            │           └── Activity rows
+            └── NavigationBar (interactive tabs)
